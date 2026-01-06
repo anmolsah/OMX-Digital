@@ -89,6 +89,7 @@ const Login = () => {
         <div className="card mt-lg" style={{ padding: "var(--spacing-md)" }}>
           <p className="text-sm text-muted mb-sm">Test Credentials:</p>
           <p className="text-sm">Admin: admin@example.com / admin123</p>
+          <p className="text-sm">Customer: testcustomer@gmail.com / 12345678</p>
         </div>
       </div>
     </div>

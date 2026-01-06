@@ -40,7 +40,7 @@ A full-stack e-commerce application built with React.js (Vite) and Node.js (Expr
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:anmolsah/OMX-Digital.git
 cd "OMX Digital"
 ```
 
@@ -98,7 +98,7 @@ npm run dev
 | Role     | Email                | Password    |
 | -------- | -------------------- | ----------- |
 | Admin    | admin@example.com    | admin123    |
-| Customer | customer@example.com | customer123 |
+| Customer | testcustomer@gmail.com | 12345678 |
 
 ## 💳 Test Payment (Razorpay)
 
@@ -190,7 +190,7 @@ OMX Digital/
 
 ## 📝 Assumptions
 
-1. MongoDB is available locally or via Atlas connection string
+1. MongoDB is available via Atlas connection string
 2. Razorpay test credentials are configured
 3. Images are stored as URLs (no file upload)
 4. Single currency (INR) for all transactions
@@ -206,4 +206,4 @@ OMX Digital/
 
 ---
 
-Built with ❤️ for the E-Commerce Interview Task
+Built with ❤️ for the E-Commerce Interview Task By OMX Digital
